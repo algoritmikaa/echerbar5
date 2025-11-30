@@ -1,0 +1,28 @@
+body {
+    font-family: sans-serif;
+}
+
+header {
+    background-color: rgb(148, 238, 238);
+    padding: 8px;
+}
+
+main h1 {
+    text-align: center;
+    color: rgb(233, 154, 51);
+}
+
+footer p {
+    background-color: rgb(121, 249, 70);
+    padding: 5px;
+}
+
+
+.algo  {
+    background-color: rgb(118, 210, 118);
+    padding: 10px;
+}
+
+h2 {
+    color: blue;
+}
